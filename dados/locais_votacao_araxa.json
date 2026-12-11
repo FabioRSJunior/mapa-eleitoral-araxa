@@ -1,0 +1,170 @@
+{
+  "1201": {
+    "lat": -19.6053658,
+    "lon": -46.939387,
+    "endereco": "RUA DR. EDMAR CUNHA, 10",
+    "nome": "ESCOLA ESTADUAL VASCO SANTOS"
+  },
+  "1023": {
+    "lat": -19.645000,
+    "lon": -47.012000,
+    "endereco": "POVOADO DE ITAIPU",
+    "nome": "ESCOLA MUNICIPAL EUNICE WEAVER"
+  },
+  "1031": {
+    "lat": -19.596853,
+    "lon": -46.9405317,
+    "endereco": "AVENIDA IMBIARA, 130",
+    "nome": "COLÉGIO DOM BOSCO"
+  },
+  "1040": {
+    "lat": -19.5936642,
+    "lon": -46.939948,
+    "endereco": "AV. GETULIO VARGAS , 75",
+    "nome": "ESCOLA MUNICIPAL DELFIM MOREIRA"
+  },
+  "1058": {
+    "lat": -19.5916077,
+    "lon": -46.9417243,
+    "endereco": "PRAÇA SÃO DOMINGOS, 370",
+    "nome": "COLÉGIO SÃO DOMINGOS"
+  },
+  "1082": {
+    "lat": -19.5865004,
+    "lon": -46.936176,
+    "endereco": "RUA PADRE ANCHIETA, 169",
+    "nome": "ESCOLA MUNICIPAL DONA GABRIELA"
+  },
+  "1090": {
+    "lat": -19.5860625,
+    "lon": -46.9380506,
+    "endereco": "RUA ABDANUR ELIAS, 100",
+    "nome": "ESCOLA ESTADUAL DOM JOSÉ GASPAR"
+  },
+  "1104": {
+    "lat": -19.5905914,
+    "lon": -46.9343378,
+    "endereco": "RUA PEPURURE, 207",
+    "nome": "ESCOLA ESTADUAL MARIA DE MAGALHÃES"
+  },
+  "1139": {
+    "lat": -19.5955973,
+    "lon": -46.9343448,
+    "endereco": "RUA PRES. OLEGÁRIO MACIEL N 745",
+    "nome": "COLÉGIO ATENA"
+  },
+  "1155": {
+    "lat": -19.6035118,
+    "lon": -46.9332099,
+    "endereco": "RUA DEZENOVE DE DEZEMBRO,  97",
+    "nome": "ESCOLA MUNICIPAL PADRE JOÃO BOTELHO"
+  },
+  "1112": {
+    "lat": -19.5970426,
+    "lon": -46.9283589,
+    "endereco": "RUA SANTO ANTONIO, 150",
+    "nome": "E E.PROF. LUIZ ANTONIO CORREA DE OLIVEIRA- POLIVALENTE"
+  },
+  "1120": {
+    "lat": -19.6031451,
+    "lon": -46.9263584,
+    "endereco": "RUA SANTO ANTONIO, 727",
+    "nome": "ESCOLA ESTADUAL PADRE ANACLETO GIRALDI"
+  },
+  "1171": {
+    "lat": -19.6084168,
+    "lon": -46.939344,
+    "endereco": "RUA FRANCISCO VERCOSA ,140",
+    "nome": "ESCOLA MUNICIPAL LIA SALGADO"
+  },
+  "1198": {
+    "lat": -19.6063435,
+    "lon": -46.9362418,
+    "endereco": "RUA DR. EDMAR CUNHA, 150 A",
+    "nome": "SERVICO SOCIAL DO COMERCIO (SESC)"
+  },
+  "1163": {
+    "lat": -19.5992613,
+    "lon": -46.9391847,
+    "endereco": "RUA THIERES BOTELHO, 386",
+    "nome": "COLÉGIO GABARITO"
+  },
+  "1210": {
+    "lat": -19.586776,
+    "lon": -46.9426564,
+    "endereco": "AV. VEREADOR JOAO SENA, 473",
+    "nome": "ESCOLA MUNICIPAL DR. EDUARDO MONTANDON"
+  },
+  "1228": {
+    "lat": -19.5806866,
+    "lon": -46.9470102,
+    "endereco": "RUA RIO GRANDE DO SUL, 790",
+    "nome": "ESCOLA ESTADUAL ARMANDO SANTOS"
+  },
+  "1236": {
+    "lat": -19.5622536,
+    "lon": -46.973821,
+    "endereco": "AV. AMAZONAS, 777",
+    "nome": "UNIARAXA"
+  },
+  "1244": {
+    "lat": -19.569500,
+    "lon": -46.931500,
+    "endereco": "RUA ONESINO SIMOES BORGES, 55",
+    "nome": "ESCOLA ESTADUAL LOREN RIOS FERES"
+  },
+  "1260": {
+    "lat": -19.5750139,
+    "lon": -46.9367479,
+    "endereco": "RUA ASTOLFO LEMOS , 200",
+    "nome": "ESCOLA ESTADUAL ROTARY"
+  },
+  "1252": {
+    "lat": -19.5821062,
+    "lon": -46.9331726,
+    "endereco": "RUA MARIA DE LOURDES MOREIRA, 315",
+    "nome": "ESCOLA ESTADUAL LUIZA DE OLIVEIRA FARIA"
+  },
+  "1279": {
+    "lat": -19.5780828,
+    "lon": -46.9266322,
+    "endereco": "RUA DEOLINDA DIAS ROSA,  325",
+    "nome": "ESCOLA MUNICIPAL AZIZ J. CHAER"
+  },
+  "1180": {
+    "lat": -19.5947891,
+    "lon": -46.961302,
+    "endereco": "RUA JOSE ANDRADE DE FREITAS, 350",
+    "nome": "ESCOLA MUNICIPAL AUXILIADORA PAIVA"
+  },
+  "1287": {
+    "lat": -19.572923,
+    "lon": -46.9401261,
+    "endereco": "AVENIDA JOSE SEVERINO DE AGUIAR, 155",
+    "nome": "E. M. PROFESSORA LEONILDA MONTANDON - CAIC"
+  },
+  "1295": {
+    "lat": -19.6048636,
+    "lon": -46.9214619,
+    "endereco": "AV. JOAQUIM PORFIRIO BOTELHO, 240",
+    "nome": "ESCOLA MUNICIPAL PIO XII"
+  },
+  "1325": {
+    "lat": -19.5618824,
+    "lon": -46.9199433,
+    "endereco": "RUA GERALDO LIMA, 75",
+    "nome": "CEMEI QUEROBINA GOMES BORGES"
+  },
+  "1333": {
+    "lat": -19.578500,
+    "lon": -46.915000,
+    "endereco": "RUA DAS AMETISTAS, 29 (AREA II)",
+    "nome": "CDH"
+  },
+  "1317": {
+    "lat": -19.5606957,
+    "lon": -46.9538637,
+    "endereco": "RUA BERNARDINO LADEIRA, 430",
+    "nome": "EMEI PROF. ROMALIA PORFIRIO DE AZEVEDO LEITE"
+  }
+}
